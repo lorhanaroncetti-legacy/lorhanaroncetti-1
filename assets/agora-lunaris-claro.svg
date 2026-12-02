@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 268" width="220" height="268" role="img" aria-labelledby="t"><title id="t">Fundando: Lunaris Code. Minha empresa: sites, apps e soluções de dados, 100% remoto.</title><style>
+.pisca{animation:piscar var(--d,5s) ease-in-out infinite}
+@keyframes piscar{0%,100%{opacity:1}50%{opacity:.3}}
+.cintila{transform-box:fill-box;transform-origin:center;animation:cintilar 4.8s ease-in-out infinite}
+@keyframes cintilar{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.78);opacity:.7}}
+.traco{animation:desenhar var(--t,3s) linear both}
+@keyframes desenhar{from{stroke-dashoffset:var(--L)}to{stroke-dashoffset:0}}
+.acende{animation:acender .8s ease-out both}
+@keyframes acender{from{opacity:.12}to{opacity:1}}
+.surge{animation:surgir .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes surgir{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.marca{transform-box:fill-box;transform-origin:left;animation:marcar .9s cubic-bezier(.3,.7,.2,1) both}
+@keyframes marcar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs></defs><g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"><g class="surge" style="animation-delay:0.15s"><g transform="translate(6 1)"><rect width="208.0" height="266" rx="16" fill="#FBF6F0" stroke="#EEE4D6" stroke-opacity="1"/><circle cx="42" cy="46" r="22" fill="#ECE8FA"/><svg x="29" y="33" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6A5DC4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 14.6A8 8 0 1 1 9.4 4.5a6.4 6.4 0 0 0 10.1 10.1z"/><path d="M17.5 3.2v3.6M15.7 5h3.6"/></svg><g transform="translate(184.0 26)"><path class="cintila" style="animation-delay:0.0s" d="M0 -6.0Q1.0 -1.0 6.0 0Q1.0 1.0 0 6.0Q-1.0 1.0 -6.0 0Q-1.0 -1.0 0 -6.0Z" fill="#EACC84"/></g><text x="20.0" y="98.0" font-size="10.5" fill="#6A5DC4" font-weight="600" letter-spacing="1.6">FUNDANDO</text><text x="20.0" y="126.0" font-size="18" fill="#3E3E62" font-weight="700" textLength="108.9" lengthAdjust="spacingAndGlyphs">Lunaris Code</text><text x="20.0" y="156.0" font-size="13.5" fill="#5C5C7E" textLength="160.3" lengthAdjust="spacingAndGlyphs">Minha empresa: sites, apps</text><text x="20.0" y="175.0" font-size="13.5" fill="#5C5C7E" textLength="160.6" lengthAdjust="spacingAndGlyphs">e soluções de dados, 100%</text><text x="20.0" y="194.0" font-size="13.5" fill="#5C5C7E" textLength="46.7" lengthAdjust="spacingAndGlyphs">remoto.</text></g></g></g></svg>
